@@ -4,7 +4,7 @@ This repository documents the complete Physical Design (PnR) flow of a Low-Power
 
 **Project focus:** Physical implementation, timing closure, and physical verification.
 
-**Developer:** Yaniv Terner (originally hosted on a separate GitHub account; commit history preserved).
+**Developer:** Yaniv Terner.
 
 ## 🛠️ Design Flow & Milestones
 
