@@ -2,6 +2,8 @@
 
 This repository documents the complete Physical Design (PnR) flow of a Low-Power RISC-V SoC core, implemented using **Cadence Innovus** in **TSMC 65nm** technology. The project covers the full cycle from synthesized gate-level netlist to a production-ready GDSII layout.
 
+**Project focus:** Physical implementation, timing closure, and physical verification.
+
 ## 🛠️ Design Flow & Milestones
 
 The following sections illustrate the physical implementation process, showcasing the evolution from a blank floorplan to a fully routed and optimized silicon layout.
