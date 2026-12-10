@@ -4,6 +4,8 @@ This repository documents the complete Physical Design (PnR) flow of a Low-Power
 
 **Project focus:** Physical implementation, timing closure, and physical verification.
 
+**Repository provenance:** Imported from [Eyal Schiff's original repository](https://github.com/EyalSchiff/RISCV-RTL2GDS), with original commit history preserved.
+
 ## 🛠️ Design Flow & Milestones
 
 The following sections illustrate the physical implementation process, showcasing the evolution from a blank floorplan to a fully routed and optimized silicon layout.
